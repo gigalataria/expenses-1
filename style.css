@@ -1,0 +1,379 @@
+* {
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+body {
+  background-color: hsl(26, 66%, 93%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.main-div {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.balance {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: hsl(10, 79%, 65%);
+  border-radius: 15px;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.malance {
+  color: white;
+}
+
+.money {
+  color: white;
+  font-size: 25px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  height: 100px;
+  padding-top: 20px;
+}
+
+.mid {
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  background-color: white;
+  margin-top: 20px;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.spend {
+  font-size: 30px;
+  color: rgb(49, 30, 13);
+  margin: 0;
+  font-weight: bolder;
+}
+
+.days {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 10px;
+}
+.mon,
+.tue,
+.wed,
+.thu,
+.fri,
+.sat,
+.sun {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.mon-1,
+.tue-1,
+.wed-1,
+.thu-1,
+.fri-1,
+.sat-1,
+.sun-1 {
+  width: 45px;
+  background-color: hsl(10, 79%, 65%);
+  border-radius: 5px;
+}
+
+.mon-1 {
+  height: 75px;
+}
+.tue-1 {
+  height: 110px;
+}
+.wed-1 {
+  height: 160px;
+  background-color: hsl(186, 34%, 65%);
+}
+.thu-1 {
+  height: 90px;
+}
+.fri-1 {
+  height: 60px;
+}
+.sat-1 {
+  height: 125px;
+}
+.sun-1 {
+  height: 70px;
+}
+
+.mon-1:hover,
+.tue-1:hover,
+.wed-1:hover,
+.thu-1:hover,
+.fri-1:hover,
+.sat-1:hover,
+.sun-1:hover {
+  opacity: 0.8;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.total {
+  margin: 0;
+  color: rgb(140, 125, 115);
+  font-size: 15px;
+}
+
+.bottom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 20px;
+}
+
+.div-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.money-2 {
+  margin: 0;
+  color: rgb(49, 30, 13);
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.bottom-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.percent {
+  margin: 0;
+  color: rgb(49, 30, 13);
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.from-last {
+  margin: 0;
+  color: rgb(140, 125, 115);
+  font-size: 15px;
+}
+
+.spent-money-mon {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  background-color: black;
+  border-radius: 5px;
+  padding: 10px 5px;
+}
+
+.mon:has(.mon-1:hover) .spent-money-mon {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mon-mon {
+  color: white;
+}
+
+.spent-money-tue {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  background-color: black;
+  border-radius: 5px;
+  padding: 10px 5px;
+}
+
+.tue:has(.tue-1:hover) .spent-money-tue {
+  opacity: 1;
+  visibility: visible;
+}
+
+.tue-mon {
+  color: white;
+}
+
+.spent-money-wed {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  background-color: black;
+  border-radius: 5px;
+  padding: 10px 5px;
+}
+
+.wed:has(.wed-1:hover) .spent-money-wed {
+  opacity: 1;
+  visibility: visible;
+}
+
+.wed-mon {
+  color: white;
+}
+
+.spent-money-thu {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  background-color: black;
+  border-radius: 5px;
+  padding: 10px 5px;
+}
+
+.thu:has(.thu-1:hover) .spent-money-thu {
+  opacity: 1;
+  visibility: visible;
+}
+
+.thu-mon {
+  color: white;
+}
+
+.spent-money-fri {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  background-color: black;
+  border-radius: 5px;
+  padding: 10px 5px;
+}
+
+.fri:has(.fri-1:hover) .spent-money-fri {
+  opacity: 1;
+  visibility: visible;
+}
+
+.fri-mon {
+  color: white;
+}
+
+.spent-money-sat {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  background-color: black;
+  border-radius: 5px;
+  padding: 10px 5px;
+}
+
+.sat:has(.sat-1:hover) .spent-money-sat {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sat-mon {
+  color: white;
+}
+
+.spent-money-sun {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  background-color: black;
+  border-radius: 5px;
+  padding: 10px 5px;
+}
+
+.sun:has(.sun-1:hover) .spent-money-sun {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sun-mon {
+  color: white;
+}
+
+@media (max-width: 450px) {
+  .balance {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .mid {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .mon-1,
+  .tue-1,
+  .wed-1,
+  .thu-1,
+  .fri-1,
+  .sat-1,
+  .sun-1 {
+    width: 25px;
+  }
+
+  .days {
+    gap: 10px;
+  }
+
+  .bottom {
+    justify-content: space-between;
+    width: 100%;
+  }
+  .spent-money-sun {
+    font-size: 10px;
+    padding: 5px 0px;
+  }
+
+  .spent-money-mon {
+    font-size: 10px;
+    padding: 5px 0px;
+  }
+
+  .spent-money-tue {
+    font-size: 10px;
+    padding: 5px 0px;
+  }
+
+  .spent-money-wed {
+    font-size: 10px;
+    padding: 5px 0px;
+  }
+
+  .spent-money-thu {
+    font-size: 10px;
+    padding: 5px 0px;
+  }
+
+  .spent-money-fri {
+    font-size: 10px;
+    padding: 3px 0px;
+  }
+
+  .spent-money-sat {
+    font-size: 10px;
+    padding: 3px 0px;
+  }
+  .spend {
+    text-align: left;
+    font-size: 25px;
+  }
+}
